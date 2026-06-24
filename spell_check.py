@@ -7,6 +7,6 @@ while t:
 
     b = TextBlob(a)  #correcting the text
 
-    # prints the corrected spelling
+    # prints the corrected spelling here
     print("corrected text: "+str(b.correct()))
     t = int(input("Try Again? 1 : 0 "))
